@@ -1,4 +1,4 @@
-# Reference Product Specification
+# Standard Product Specification
 
 ## Product Types
 
