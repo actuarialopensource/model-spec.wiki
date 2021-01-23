@@ -74,6 +74,11 @@
 
 * Present Value of Net Cashflows
 
+## Output
+
+* Aggregated cashflows
+* Present values
+
 
 
 
